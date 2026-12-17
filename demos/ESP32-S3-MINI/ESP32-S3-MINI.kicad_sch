@@ -36517,7 +36517,7 @@
 				)
 			)
 		)
-		(property "Value" "Reset"
+		(property "Value" "RESET"
 			(at 115.57 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)

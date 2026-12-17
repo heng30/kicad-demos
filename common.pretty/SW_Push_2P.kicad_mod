@@ -6,7 +6,7 @@
 	(property "Reference" "Ref**"
 		(at 0 -2.486 0)
 		(layer "F.SilkS")
-		(uuid "4a36c428-13ec-4807-95b3-0758faeb7d7d")
+		(uuid "210c698c-38be-4033-9e3d-7a4ef8c29c25")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "SW_Push_2P"
 		(at 0 4 0)
 		(layer "F.Fab")
-		(uuid "3412258a-e460-46bb-bdfa-9fb04c4e931b")
+		(uuid "39b74734-d216-452c-8d38-ee9a7553a261")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "69b6ed1b-9d3b-4599-aa4f-a8d8acb44ca2")
+		(uuid "eabf8343-b924-4387-a090-44778bdae6ab")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,29 +38,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "ad90502b-4ae4-4fc2-bcff-461daf10a68e")
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
-	(property "JLC_3DModel" "167cb812923f4f7cbb49e982a3bb3b9d"
-		(at 0 0 0)
-		(layer "Cmts.User")
-		(hide yes)
-		(uuid "fc7f75c2-bd49-4d6f-8506-c9de678a3a79")
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-	)
-	(property "JLC_3D_Size" "4.8 2.9"
-		(at 0 0 0)
-		(layer "Cmts.User")
-		(hide yes)
-		(uuid "69c8173c-02e5-4b34-8346-f028211a06a6")
+		(uuid "3eae3c6a-d156-49c3-9f29-5f3bc036aa65")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -76,7 +54,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "a87d0a29-2867-4b56-827b-d004eb9c6fb3")
+		(uuid "1e1019a4-ec90-4cfe-8f67-0e8b953a27f0")
 	)
 	(fp_line
 		(start -2.032 -1.0812)
@@ -86,7 +64,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "b11f7f7f-2a43-4bc2-981b-2597025a0a86")
+		(uuid "80ba715d-2b4b-457b-851c-d323f6e1f73a")
 	)
 	(fp_line
 		(start -2.032 1.524)
@@ -96,7 +74,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "a882be56-f20e-442b-b396-fac949cba2bf")
+		(uuid "e81b4409-fd47-46fe-aeaa-fed4f478adc6")
 	)
 	(fp_line
 		(start 2.032 -1.524)
@@ -106,7 +84,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "fa7e9d14-6469-42b6-bf62-ecb3d9c1e15c")
+		(uuid "e4d6409b-353b-4f93-a926-c9b70a78508d")
 	)
 	(fp_line
 		(start 2.032 1.0812)
@@ -116,7 +94,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "ce56a634-b13b-4d79-b6e5-a726a68205c0")
+		(uuid "e68b11e8-7c42-4d26-9ced-9bfd0f48b343")
 	)
 	(fp_line
 		(start 2.032 1.524)
@@ -126,7 +104,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "da9d7a33-7d40-414b-9ec9-6b6806be2d41")
+		(uuid "0c013755-5c2f-4b3e-8f9e-8e24464712f5")
 	)
 	(fp_rect
 		(start -1.2065 -1.016)
@@ -137,7 +115,7 @@
 		)
 		(fill no)
 		(layer "F.SilkS")
-		(uuid "5756eecf-db71-40ef-850b-56318448ee70")
+		(uuid "b36b0bf7-49c0-4c9f-940d-6512351a91cf")
 	)
 	(fp_circle
 		(center -0.0056 0.0018)
@@ -148,7 +126,7 @@
 		)
 		(fill no)
 		(layer "F.SilkS")
-		(uuid "19b96df7-342f-4fa1-8481-4501851bcada")
+		(uuid "8b28f7e6-418a-4942-aaa8-602227a4d745")
 	)
 	(fp_rect
 		(start -3.059 -1.1)
@@ -159,23 +137,23 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "8df2e9a6-4b48-42b1-86f3-f165f0e90c7a")
+		(uuid "2f7c781d-f359-4fe2-aaf7-b90b02ff600e")
 	)
 	(fp_circle
 		(center -2.4501 1.4501)
 		(end -2.4201 1.4501)
 		(stroke
 			(width 0.06)
-			(type default)
+			(type solid)
 		)
 		(fill no)
-		(layer "User.5")
-		(uuid "8a4d405c-fb0f-43c8-8995-f23c07a6507f")
+		(layer "User.3")
+		(uuid "4a21bd48-3b57-448f-bca8-37cc8bde313b")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "acad48e3-baf0-4623-933e-a4e6e8c02a6a")
+		(uuid "2fbb3993-8f15-4641-a1b4-e1f0be192f78")
 		(effects
 			(font
 				(size 0.5 0.5)
@@ -190,7 +168,7 @@
 		(solder_mask_margin 0.05)
 		(solder_paste_margin 0)
 		(thermal_bridge_angle 0)
-		(uuid "9da8114f-73a3-4fe6-932f-12c3d4e51843")
+		(uuid "8b2a817f-bf4b-4cb5-8731-5509cbaa9f7c")
 	)
 	(pad "2" smd rect
 		(at 2.159 0)
@@ -199,11 +177,11 @@
 		(solder_mask_margin 0.05)
 		(solder_paste_margin 0)
 		(thermal_bridge_angle 0)
-		(uuid "7eeb5f82-5bee-4b5a-b494-c416d2a6341c")
+		(uuid "6e06637c-1864-4490-8145-adb40e56ef97")
 	)
 	(zone
 		(layer "User.3")
-		(uuid "35755a72-a95d-4d6e-8877-0dcad209f6e6")
+		(uuid "51538a1e-a69d-402e-939f-0df583ff1fb8")
 		(hatch edge 0.5)
 		(priority 100)
 		(connect_pads yes
@@ -230,7 +208,7 @@
 	)
 	(zone
 		(layer "User.4")
-		(uuid "f7086bb2-5dc9-4e21-9133-6c028f620558")
+		(uuid "bd256fc0-ccff-4dac-85c6-09c465ae86f3")
 		(hatch edge 0.5)
 		(priority 100)
 		(connect_pads yes
@@ -257,7 +235,7 @@
 	)
 	(zone
 		(layer "User.4")
-		(uuid "e9186874-fd8c-4333-81d2-3959282a2308")
+		(uuid "82b0472f-e61a-4f67-be30-84f2c8ae1b04")
 		(hatch edge 0.5)
 		(priority 100)
 		(connect_pads yes
@@ -283,7 +261,7 @@
 		)
 	)
 	(embedded_fonts no)
-	(model "${KIPRJMOD}/EASYEDA_MODELS/KEY-SMD_L4.0-W3.0-LS4.9-1.step"
+	(model "${KICAD10_3DMODEL_DIR}/Button_Switch_SMD.3dshapes/SW_SPST_TS-1088-xR020.stpZ"
 		(offset
 			(xyz -0 -0 0)
 		)

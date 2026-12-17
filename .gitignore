@@ -2,6 +2,7 @@
 /**/.history
 /**/fabrication-toolkit-options.json
 /**/fp-lib-table
+/**/*.lck
 
 *.bak
 template.png

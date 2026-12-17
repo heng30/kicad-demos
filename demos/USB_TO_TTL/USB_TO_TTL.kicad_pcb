@@ -1331,14 +1331,14 @@
 			)
 		)
 	)
-	(footprint "Button_Switch_THT:SW_Tactile_SKHH_Angled"
+	(footprint "common:SW_Tactile_SKHH_Angled"
 		(layer "F.Cu")
 		(uuid "4db2c17a-30a3-430e-9454-0dd5ebc785b3")
 		(at 143 106.75 180)
 		(descr "tactile switch 6mm ALPS SKHH right angle http://www.alps.com/prod/info/E/HTML/Tact/SnapIn/SKHH/SKHHLUA010.html")
 		(tags "tactile switch 6mm ALPS SKHH right angle")
 		(property "Reference" "SW1"
-			(at 2.25 -3.5 0)
+			(at 2.25 2.5 180)
 			(layer "F.SilkS")
 			(uuid "dd8fdc9b-899f-44f8-b56e-14012b615bf2")
 			(effects
@@ -1349,9 +1349,8 @@
 			)
 		)
 		(property "Value" "SW_Push"
-			(at 2.25 5.09 0)
+			(at 2.25 5.09 180)
 			(layer "F.Fab")
-			(hide yes)
 			(uuid "39053690-c84c-435d-bae6-729f1b36de93")
 			(effects
 				(font
@@ -1768,7 +1767,7 @@
 			(uuid "448f286d-88d6-4952-9db9-8a85be50a784")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 2.25 -1.5 0)
+			(at 2.25 -1.5 180)
 			(layer "F.Fab")
 			(uuid "2e10a8b7-5c5d-4a33-accb-cc36d8d8299b")
 			(effects
@@ -1817,7 +1816,7 @@
 			(uuid "807b1039-c44c-43c0-b21a-57e696665046")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_THT.3dshapes/SW_Tactile_SKHH_Angled.stpZ"
+		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_THT.3dshapes/SW_Tactile_SPST_Angled_PTS645Vx58-2LFS.stpZ"
 			(offset
 				(xyz 0 0 0)
 			)

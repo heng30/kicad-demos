@@ -40,8 +40,8 @@
         "other_text_upright": false,
         "pads": {
           "drill": 0.0,
-          "height": 0.65,
-          "width": 1.56
+          "height": 0.6,
+          "width": 1.325
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -703,7 +703,7 @@
         "uuid": "e4c9996b-d829-4e8e-8a8c-80394f866085"
       }
     ],
-    "used_designators": "H1-4,#FLG1-2,J1-3,SW1-4,D1,C1-7,#PWR1-30,R1-7,U1-3",
+    "used_designators": "H1-4,#FLG1-2,J1-3,SW1-4,D1,C1-7,#PWR1-31,R1-7,U1-4",
     "variants": []
   },
   "sheets": [

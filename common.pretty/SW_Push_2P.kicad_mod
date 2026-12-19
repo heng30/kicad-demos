@@ -6,7 +6,7 @@
 	(property "Reference" "Ref**"
 		(at 0 -2.486 0)
 		(layer "F.SilkS")
-		(uuid "210c698c-38be-4033-9e3d-7a4ef8c29c25")
+		(uuid "cf256760-bbf3-4f39-b589-f9b213b7101c")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -16,7 +16,7 @@
 	(property "Value" "SW_Push_2P"
 		(at 0 4 0)
 		(layer "F.Fab")
-		(uuid "39b74734-d216-452c-8d38-ee9a7553a261")
+		(uuid "2736d1bf-22aa-4048-a186-429db6d90ba1")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -27,7 +27,7 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "eabf8343-b924-4387-a090-44778bdae6ab")
+		(uuid "43fc2629-677f-4229-b489-b583c877e1d3")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -38,13 +38,14 @@
 		(at 0 0 0)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "3eae3c6a-d156-49c3-9f29-5f3bc036aa65")
+		(uuid "e4b1a89c-83ce-4a3c-b50b-411f250ead0e")
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 		)
 	)
+	(attr smd)
 	(duplicate_pad_numbers_are_jumpers no)
 	(fp_line
 		(start -2.032 -1.524)
@@ -54,7 +55,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "1e1019a4-ec90-4cfe-8f67-0e8b953a27f0")
+		(uuid "169d04b0-d607-4932-ba1a-0f485ef8b4fe")
 	)
 	(fp_line
 		(start -2.032 -1.0812)
@@ -64,7 +65,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "80ba715d-2b4b-457b-851c-d323f6e1f73a")
+		(uuid "5523953f-1563-4ecf-a22d-5f785e749c6a")
 	)
 	(fp_line
 		(start -2.032 1.524)
@@ -74,7 +75,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "e81b4409-fd47-46fe-aeaa-fed4f478adc6")
+		(uuid "f9a105a3-2d6b-4cd1-9bba-de2f7b7e1e18")
 	)
 	(fp_line
 		(start 2.032 -1.524)
@@ -84,7 +85,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "e4d6409b-353b-4f93-a926-c9b70a78508d")
+		(uuid "2c6b121e-adf7-4100-b52f-cd8d93ecd11a")
 	)
 	(fp_line
 		(start 2.032 1.0812)
@@ -94,7 +95,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "e68b11e8-7c42-4d26-9ced-9bfd0f48b343")
+		(uuid "ce075110-0eca-4a5a-99b0-1090ebd76f06")
 	)
 	(fp_line
 		(start 2.032 1.524)
@@ -104,7 +105,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "0c013755-5c2f-4b3e-8f9e-8e24464712f5")
+		(uuid "b298526b-fd8c-4469-9217-138912fc68e1")
 	)
 	(fp_rect
 		(start -1.2065 -1.016)
@@ -115,7 +116,7 @@
 		)
 		(fill no)
 		(layer "F.SilkS")
-		(uuid "b36b0bf7-49c0-4c9f-940d-6512351a91cf")
+		(uuid "440c3130-e39e-44fa-aee0-7ce3d3aa5689")
 	)
 	(fp_circle
 		(center -0.0056 0.0018)
@@ -126,7 +127,7 @@
 		)
 		(fill no)
 		(layer "F.SilkS")
-		(uuid "8b28f7e6-418a-4942-aaa8-602227a4d745")
+		(uuid "4740a4c9-3399-4288-8002-68f4b3371b4c")
 	)
 	(fp_rect
 		(start -3.059 -1.1)
@@ -137,7 +138,7 @@
 		)
 		(fill no)
 		(layer "F.CrtYd")
-		(uuid "2f7c781d-f359-4fe2-aaf7-b90b02ff600e")
+		(uuid "a85465db-990e-4e12-baf9-4f06a8e1dc2a")
 	)
 	(fp_circle
 		(center -2.4501 1.4501)
@@ -148,12 +149,12 @@
 		)
 		(fill no)
 		(layer "User.3")
-		(uuid "4a21bd48-3b57-448f-bca8-37cc8bde313b")
+		(uuid "59e87099-920a-494f-a9a1-4540fa83d36f")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 0 0 0)
 		(layer "F.Fab")
-		(uuid "2fbb3993-8f15-4641-a1b4-e1f0be192f78")
+		(uuid "3caeac67-28ac-4cbd-a91b-0b7f997313c7")
 		(effects
 			(font
 				(size 0.5 0.5)
@@ -168,7 +169,7 @@
 		(solder_mask_margin 0.05)
 		(solder_paste_margin 0)
 		(thermal_bridge_angle 0)
-		(uuid "8b2a817f-bf4b-4cb5-8731-5509cbaa9f7c")
+		(uuid "eec874fb-3400-4e3c-aa0e-4bc0ad54882d")
 	)
 	(pad "2" smd rect
 		(at 2.159 0)
@@ -177,11 +178,11 @@
 		(solder_mask_margin 0.05)
 		(solder_paste_margin 0)
 		(thermal_bridge_angle 0)
-		(uuid "6e06637c-1864-4490-8145-adb40e56ef97")
+		(uuid "125af65e-7986-4684-b096-bd7a179963d1")
 	)
 	(zone
 		(layer "User.3")
-		(uuid "51538a1e-a69d-402e-939f-0df583ff1fb8")
+		(uuid "5ec7e69e-3eaa-4ced-944d-297833ee5f05")
 		(hatch edge 0.5)
 		(priority 100)
 		(connect_pads yes
@@ -208,7 +209,7 @@
 	)
 	(zone
 		(layer "User.4")
-		(uuid "bd256fc0-ccff-4dac-85c6-09c465ae86f3")
+		(uuid "98ed99de-96e1-40ba-b7a0-ebeb85627b31")
 		(hatch edge 0.5)
 		(priority 100)
 		(connect_pads yes
@@ -235,7 +236,7 @@
 	)
 	(zone
 		(layer "User.4")
-		(uuid "82b0472f-e61a-4f67-be30-84f2c8ae1b04")
+		(uuid "7e35a50b-21dd-47f1-9ae2-0dbb93bcbe6f")
 		(hatch edge 0.5)
 		(priority 100)
 		(connect_pads yes

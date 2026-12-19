@@ -40,8 +40,8 @@
         "other_text_upright": false,
         "pads": {
           "drill": 0.0,
-          "height": 0.6,
-          "width": 1.325
+          "height": 0.8,
+          "width": 0.8
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -78,11 +78,23 @@
       ],
       "drc_exclusions": [
         [
-          "lib_footprint_mismatch|121750000|83659000|64496dd2-c69c-46be-b437-6115c67356d1|00000000-0000-0000-0000-000000000000",
+          "lib_footprint_mismatch|140000000|58125000|1415826a-824a-49d6-b0cc-25dc408b3211|00000000-0000-0000-0000-000000000000",
           ""
         ],
         [
-          "lib_footprint_mismatch|124250000|97500000|d32c1fe0-5663-464e-b47b-0e4e275fd142|00000000-0000-0000-0000-000000000000",
+          "silk_overlap|149070000|80480000|1df34a88-51de-4cf9-88ba-f7408633a317|8c554b4d-f04e-44bb-bd0b-85f606ee16fd",
+          ""
+        ],
+        [
+          "silk_overlap|149190000|80480000|1df34a88-51de-4cf9-88ba-f7408633a317|82f8f06a-a8aa-45d1-9b16-41be0ef69e62",
+          ""
+        ],
+        [
+          "silk_overlap|149380000|80575000|47797f6a-075c-4985-b7ba-5b7d2d073cfd|82f8f06a-a8aa-45d1-9b16-41be0ef69e62",
+          ""
+        ],
+        [
+          "silk_overlap|149380000|81265000|47797f6a-075c-4985-b7ba-5b7d2d073cfd|ad1ee7fa-2383-4295-b891-820ad599c2d7",
           ""
         ]
       ],
@@ -129,7 +141,7 @@
         "padstack": "warning",
         "pth_inside_courtyard": "error",
         "shorting_items": "error",
-        "silk_edge_clearance": "warning",
+        "silk_edge_clearance": "ignore",
         "silk_over_copper": "warning",
         "silk_overlap": "warning",
         "skew_out_of_range": "error",
@@ -160,17 +172,17 @@
         "min_copper_edge_clearance": 0.1,
         "min_groove_width": 0.0,
         "min_hole_clearance": 0.15,
-        "min_hole_to_hole": 0.15,
+        "min_hole_to_hole": 0.25,
         "min_microvia_diameter": 0.2,
         "min_microvia_drill": 0.1,
         "min_resolved_spokes": 2,
         "min_silk_clearance": 0.0,
-        "min_text_height": 0.1,
-        "min_text_thickness": 0.01,
-        "min_through_hole_diameter": 0.15,
+        "min_text_height": 0.8,
+        "min_text_thickness": 0.08,
+        "min_through_hole_diameter": 0.3,
         "min_track_width": 0.2,
-        "min_via_annular_width": 0.025,
-        "min_via_diameter": 0.2,
+        "min_via_annular_width": 0.1,
+        "min_via_diameter": 0.5,
         "solder_mask_to_copper_clearance": 0.005,
         "use_height_for_length_calcs": true
       },
@@ -254,10 +266,6 @@
         {
           "diameter": 0.0,
           "drill": 0.0
-        },
-        {
-          "diameter": 0.2,
-          "drill": 0.15
         },
         {
           "diameter": 0.5,
@@ -532,7 +540,7 @@
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.15,
+        "clearance": 0.2,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -700,15 +708,15 @@
       {
         "filename": "ESP32-S3-MINI.kicad_sch",
         "name": "根目录",
-        "uuid": "e4c9996b-d829-4e8e-8a8c-80394f866085"
+        "uuid": "b7162ecb-7b95-4b20-b818-1ddc5a34ab33"
       }
     ],
-    "used_designators": "H1-4,#FLG1-2,J1-3,SW1-4,D1,C1-7,#PWR1-31,R1-7,U1-4",
+    "used_designators": "H1-4,#FLG1-2,L1,J1-4,SW1-3,R1-11,D1-6,C1-8,#PWR1-46,F1,U1-4",
     "variants": []
   },
   "sheets": [
     [
-      "e4c9996b-d829-4e8e-8a8c-80394f866085",
+      "b7162ecb-7b95-4b20-b818-1ddc5a34ab33",
       "根目录"
     ]
   ],

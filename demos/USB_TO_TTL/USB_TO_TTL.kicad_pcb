@@ -25,6 +25,10 @@
 		(29 "B.CrtYd" user "B.Courtyard")
 		(35 "F.Fab" user)
 		(33 "B.Fab" user)
+		(39 "User.1" user)
+		(41 "User.2" user)
+		(43 "User.3" user)
+		(45 "User.4" user)
 	)
 	(setup
 		(stackup
@@ -5385,9 +5389,21 @@
 		(uuid "4b515f74-7020-4f7e-96cf-0c5f09eded72")
 	)
 	(gr_text "5V"
-		(at 162.2 91.5 0)
+		(at 159.45 91.5 0)
 		(layer "F.SilkS")
 		(uuid "50017fc4-9d6d-4ff5-9605-8cb543f563df")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(gr_text "5V"
+		(at 162 91.5 0)
+		(layer "F.SilkS")
+		(uuid "37c51cc0-02e8-43c5-8bff-e7dda1812a91")
 		(effects
 			(font
 				(size 1 1)
@@ -5408,10 +5424,10 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "GND"
-		(at 163.75 109 0)
+	(gr_text "3V3"
+		(at 163.785714 105.75 0)
 		(layer "F.SilkS")
-		(uuid "4634c6d3-b85c-4c2c-a231-223c1f81cd34")
+		(uuid "b68cdfdc-2941-4678-809c-836f8a04ad02")
 		(effects
 			(font
 				(size 1 1)
@@ -5420,10 +5436,10 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "3V3"
-		(at 163.785714 105.75 0)
+	(gr_text "5V"
+		(at 164.5 91.5 0)
 		(layer "F.SilkS")
-		(uuid "b68cdfdc-2941-4678-809c-836f8a04ad02")
+		(uuid "8445b0a5-03d3-431b-a666-a44df3e01429")
 		(effects
 			(font
 				(size 1 1)
@@ -5456,18 +5472,6 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "5V"
-		(at 164.75 91.5 0)
-		(layer "F.SilkS")
-		(uuid "37c51cc0-02e8-43c5-8bff-e7dda1812a91")
-		(effects
-			(font
-				(size 1 1)
-				(thickness 0.1)
-			)
-			(justify left bottom)
-		)
-	)
 	(gr_text "TX"
 		(at 164.833333 100.625 0)
 		(layer "F.SilkS")
@@ -5480,10 +5484,10 @@
 			(justify left bottom)
 		)
 	)
-	(gr_text "5V"
-		(at 167.25 91.5 0)
+	(gr_text "GND"
+		(at 165 109.25 0)
 		(layer "F.SilkS")
-		(uuid "8445b0a5-03d3-431b-a666-a44df3e01429")
+		(uuid "4634c6d3-b85c-4c2c-a231-223c1f81cd34")
 		(effects
 			(font
 				(size 1 1)
@@ -5493,7 +5497,7 @@
 		)
 	)
 	(gr_text "3V3"
-		(at 169.5 91.5 0)
+		(at 168 91.5 0)
 		(layer "F.SilkS")
 		(uuid "b7bddf4b-47de-463c-8c4a-7407ec9a6828")
 		(effects

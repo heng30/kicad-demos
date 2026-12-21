@@ -40,8 +40,8 @@
         "other_text_upright": false,
         "pads": {
           "drill": 0.0,
-          "height": 0.65,
-          "width": 1.56
+          "height": 1.45,
+          "width": 1.175
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -284,7 +284,16 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [],
+    "erc_exclusions": [
+      [
+        "multiple_net_names|2235200|1333500|621fb40d-229b-4017-a45e-a9a08623d4d1|5da90ad3-095e-4787-8622-bad4434808a7|/9bff1713-223c-4e40-b85c-2b3eb7cf094d|/9bff1713-223c-4e40-b85c-2b3eb7cf094d|/9bff1713-223c-4e40-b85c-2b3eb7cf094d",
+        ""
+      ],
+      [
+        "multiple_net_names|2260600|368300|c6f8dbb9-86e4-40f1-adb1-4c16cce14ae2|22a2975d-c86a-444b-b9fb-8266b62ff0ad|/9bff1713-223c-4e40-b85c-2b3eb7cf094d|/9bff1713-223c-4e40-b85c-2b3eb7cf094d|/9bff1713-223c-4e40-b85c-2b3eb7cf094d",
+        ""
+      ]
+    ],
     "meta": {
       "version": 0
     },
@@ -696,7 +705,7 @@
         "uuid": "9bff1713-223c-4e40-b85c-2b3eb7cf094d"
       }
     ],
-    "used_designators": "H1-4,#FLG1-4,SW1-2,R1-8,J1-6,D1,C1-15,Y1-2,#PWR1-34,U1-4",
+    "used_designators": "H1-4,#FLG1-4,SW1-2,JP1-2,R1-8,J1-6,D1,C1-15,Y1-2,#PWR1-34,U1-4",
     "variants": []
   },
   "sheets": [

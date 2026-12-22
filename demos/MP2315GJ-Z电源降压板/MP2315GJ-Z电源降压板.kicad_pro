@@ -540,7 +540,11 @@
     "meta": {
       "version": 5
     },
-    "net_colors": null,
+    "net_colors": {
+      "+5V": "rgb(0, 132, 132)",
+      "Net-(U1-SW)": "rgb(132, 0, 132)",
+      "VCC": "rgb(128, 77, 0)"
+    },
     "netclass_assignments": null,
     "netclass_patterns": []
   },

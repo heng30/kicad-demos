@@ -3,6 +3,7 @@
 /**/fabrication-toolkit-options.json
 /**/fp-lib-table
 /**/*.lck
+/plugin/copperpour-pcm-v0.21.1-linux.zip
 
 *.bak
 template.png

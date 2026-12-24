@@ -77926,7 +77926,7 @@
 					(type outline)
 				)
 			)
-			(pin passive line
+			(pin power_in line
 				(at -11.43 12.7 0)
 				(length 2.54)
 				(name "VM"
@@ -78016,7 +78016,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin input line
 				(at -11.43 0 0)
 				(length 2.54)
 				(name "VREF"
@@ -78034,7 +78034,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin power_out line
 				(at -11.43 -2.54 0)
 				(length 2.54)
 				(name "AVDD"
@@ -78052,7 +78052,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin power_out line
 				(at -11.43 -5.08 0)
 				(length 2.54)
 				(name "DVDD"
@@ -78106,7 +78106,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin output line
 				(at -11.43 -12.7 0)
 				(length 2.54)
 				(name "SO"
@@ -78124,7 +78124,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin input line
 				(at -11.43 -15.24 0)
 				(length 2.54)
 				(name "IDRIVE"
@@ -78142,7 +78142,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin input line
 				(at 11.43 -15.24 180)
 				(length 2.54)
 				(name "nSLEEP"
@@ -78160,7 +78160,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin input line
 				(at 11.43 -12.7 180)
 				(length 2.54)
 				(name "EN"
@@ -78178,7 +78178,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin input line
 				(at 11.43 -10.16 180)
 				(length 2.54)
 				(name "PH"
@@ -78214,7 +78214,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin output line
 				(at 11.43 -5.08 180)
 				(length 2.54)
 				(name "GH1"
@@ -78232,7 +78232,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin input line
 				(at 11.43 -2.54 180)
 				(length 2.54)
 				(name "SH1"
@@ -78250,7 +78250,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin output line
 				(at 11.43 0 180)
 				(length 2.54)
 				(name "GL1"
@@ -78268,7 +78268,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin input line
 				(at 11.43 2.54 180)
 				(length 2.54)
 				(name "SN"
@@ -78286,7 +78286,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin input line
 				(at 11.43 5.08 180)
 				(length 2.54)
 				(name "SP"
@@ -78304,7 +78304,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin output line
 				(at 11.43 7.62 180)
 				(length 2.54)
 				(name "GL2"
@@ -78322,7 +78322,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin input line
 				(at 11.43 10.16 180)
 				(length 2.54)
 				(name "SH2"
@@ -78340,7 +78340,7 @@
 					)
 				)
 			)
-			(pin passive line
+			(pin output line
 				(at 11.43 12.7 180)
 				(length 2.54)
 				(name "GH2"

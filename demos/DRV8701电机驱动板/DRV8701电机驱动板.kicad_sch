@@ -24575,7 +24575,7 @@
 						(type outline)
 					)
 				)
-				(pin passive line
+				(pin power_in line
 					(at -11.43 12.7 0)
 					(length 2.54)
 					(name "VM"
@@ -24665,7 +24665,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin input line
 					(at -11.43 0 0)
 					(length 2.54)
 					(name "VREF"
@@ -24755,7 +24755,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin output line
 					(at -11.43 -12.7 0)
 					(length 2.54)
 					(name "SO"
@@ -24773,7 +24773,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin input line
 					(at -11.43 -15.24 0)
 					(length 2.54)
 					(name "IDRIVE"
@@ -24791,7 +24791,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin input line
 					(at 11.43 -15.24 180)
 					(length 2.54)
 					(name "nSLEEP"
@@ -24809,7 +24809,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin input line
 					(at 11.43 -12.7 180)
 					(length 2.54)
 					(name "EN"
@@ -24827,7 +24827,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin input line
 					(at 11.43 -10.16 180)
 					(length 2.54)
 					(name "PH"
@@ -24863,7 +24863,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin output line
 					(at 11.43 -5.08 180)
 					(length 2.54)
 					(name "GH1"
@@ -24881,7 +24881,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin input line
 					(at 11.43 -2.54 180)
 					(length 2.54)
 					(name "SH1"
@@ -24899,7 +24899,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin output line
 					(at 11.43 0 180)
 					(length 2.54)
 					(name "GL1"
@@ -24917,7 +24917,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin input line
 					(at 11.43 2.54 180)
 					(length 2.54)
 					(name "SN"
@@ -24935,7 +24935,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin input line
 					(at 11.43 5.08 180)
 					(length 2.54)
 					(name "SP"
@@ -24953,7 +24953,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin output line
 					(at 11.43 7.62 180)
 					(length 2.54)
 					(name "GL2"
@@ -24971,7 +24971,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin input line
 					(at 11.43 10.16 180)
 					(length 2.54)
 					(name "SH2"
@@ -24989,7 +24989,7 @@
 						)
 					)
 				)
-				(pin passive line
+				(pin output line
 					(at 11.43 12.7 180)
 					(length 2.54)
 					(name "GH2"
@@ -93955,6 +93955,84 @@
 		)
 	)
 	(symbol
+		(lib_id "OLIMEX_Power:PWR_FLAG")
+		(at 38.1 43.18 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3abbf6af-2228-47d8-8681-808d25103abe")
+		(property "Reference" "#FLG011"
+			(at 38.1 40.767 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 38.0999 38.1 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 38.1 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 38.1 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9f2d4d11-3815-4505-aa38-e74255564e18")
+		)
+		(instances
+			(project "DRV8701电机驱动板"
+				(path "/45504172-48e6-436c-9daa-b0264e485568"
+					(reference "#FLG011")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "common:COON(XT30UPB-M)")
 		(at 118.11 181.61 0)
 		(unit 1)
@@ -94236,6 +94314,84 @@
 			(project "DRV8701电机驱动板"
 				(path "/45504172-48e6-436c-9daa-b0264e485568"
 					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "OLIMEX_Power:PWR_FLAG")
+		(at 38.1 118.11 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4c6db29f-20ef-4668-8914-4f80bf2caf86")
+		(property "Reference" "#FLG012"
+			(at 38.1 115.697 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 38.0999 113.03 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 38.1 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 38.1 118.11 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 38.1 118.11 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1dce2be5-396c-46fa-a940-5bf4fb4335a7")
+		)
+		(instances
+			(project "DRV8701电机驱动板"
+				(path "/45504172-48e6-436c-9daa-b0264e485568"
+					(reference "#FLG012")
 					(unit 1)
 				)
 			)
@@ -95840,84 +95996,6 @@
 			(project "DRV8701电机驱动板"
 				(path "/45504172-48e6-436c-9daa-b0264e485568"
 					(reference "J1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "OLIMEX_Power:PWR_FLAG")
-		(at 247.65 35.56 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "86617dd9-06e7-4835-8800-baeb27cefb77")
-		(property "Reference" "#FLG09"
-			(at 247.65 33.147 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "PWR_FLAG"
-			(at 247.6499 30.48 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 247.65 35.56 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 247.65 35.56 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.524 1.524)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 247.65 35.56 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e609accf-2b59-4145-9896-cfa1fe452a93")
-		)
-		(instances
-			(project "DRV8701电机驱动板"
-				(path "/45504172-48e6-436c-9daa-b0264e485568"
-					(reference "#FLG09")
 					(unit 1)
 				)
 			)

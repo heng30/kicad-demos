@@ -696,7 +696,7 @@
         "uuid": "45504172-48e6-436c-9daa-b0264e485568"
       }
     ],
-    "used_designators": "SW1,#FLG1-10,H1-4,L1,CN1-3,SW_3P(滑动开关)1,J1,R1-5,Q1-8,U1-5,C1-14,D1-3,#PWR1-24",
+    "used_designators": "SW1,#FLG1-12,H1-4,L1,CN1-3,SW_3P(滑动开关)1,J1,R1-5,Q1-8,U1-5,C1-14,D1-3,#PWR1-24",
     "variants": []
   },
   "sheets": [
